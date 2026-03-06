@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SIAGA ABSEN TAMALATE</title>
+    <meta name="description" content="Sistem Informasi Absensi Pegawai Kecamatan Tamalate">
+    
+    <!-- Favicon (Opsional) -->
+    <link rel="icon" href="https://picsum.photos/seed/office/32/32" type="image/png">
+
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden;
+            background-color: #f8fafc;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* Container untuk Iframe */
+        .app-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Loading Spinner */
+        .loader {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            z-index: -1;
+        }
+        
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border-left-color: #ef4444;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .loading-text {
+            margin-top: 10px;
+            color: #64748b;
+            font-size: 14px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="loader">
+        <div class="spinner"></div>
+        <div class="loading-text">Memuat Aplikasi SIAGA ABSEN...</div>
+    </div>
+
+    <div class="app-container">
+        <!-- GANTI URL DI BAWAH INI DENGAN URL APLIKASI ANDA -->
+        <iframe 
+            src="https://ais-pre-h4b4ru6ri6wksqkatb7jwt-29071770337.asia-east1.run.app" 
+            allow="camera; geolocation; microphone"
+            title="Siaga Absen Tamalate">
+        </iframe>
+    </div>
+
+</body>
+</html>
